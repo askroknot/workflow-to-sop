@@ -5,6 +5,14 @@ title. You can also request a reusable skill name. Start with [the skill
 instructions](SKILL.md) and use the [draft template](references/DRAFT-TEMPLATE.md)
 to record decisions, stop conditions, and evidence for review.
 
+## Want help documenting a recurring process?
+
+Tell me which process you want to document and where people get stuck.
+I’ll turn your existing notes into a workflow and SOP, walk through the draft
+with your team, and revise it based on what we find.
+
+Email [astronaut@gmail.com](mailto:astronaut@gmail.com?subject=SOP%20project%20inquiry) with a brief description of the process.
+
 ## Local helper
 
 The helper requires Python 3.10+ and uses only the standard library. Run these
