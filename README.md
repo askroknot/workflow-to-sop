@@ -11,7 +11,7 @@ Tell me which process you want to document and where people get stuck.
 I’ll turn your existing notes into a workflow and SOP, walk through the draft
 with your team, and revise it based on what we find.
 
-Email [astronaut@gmail.com](mailto:astronaut@gmail.com?subject=SOP%20project%20inquiry) with a brief description of the process.
+Email [askroknot@gmail.com](mailto:askroknot@gmail.com?subject=SOP%20project%20inquiry) with a brief description of the process.
 
 ## Local helper
 
